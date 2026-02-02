@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=./node_modules/envio/evm.schema.json
+name: envio-indexer
+networks:
+- id: 1
+  start_block: 0
+  contracts:
+  - name: AdaptiveCurveIrm
+    address:
+    - 0x870aC11D48B15DB9a138Cf899d20F13F79Ba00BC
+    handler: src/EventHandlers.ts
+    events:
+    - event: BorrowRateUpdate(bytes32 indexed id, uint256 avgBorrowRate, uint256 rateAtTarget)
+unordered_multichain_mode: true
+preload_handlers: true

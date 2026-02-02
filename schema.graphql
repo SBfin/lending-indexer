@@ -1,0 +1,7 @@
+type AdaptiveCurveIrm_BorrowRateUpdate {
+  id: ID!
+  event_id: String!
+  avgBorrowRate: BigInt!
+  rateAtTarget: BigInt!
+}
+
